@@ -1,0 +1,8 @@
+tool,url,pricing_model,credits_expire,watertight_stl,shopify_glb_under_15mb,local_vram_required,best_use_case
+Photo3D.org,https://photo3d.org/,One-time buy-out packs or plans,No (one-time packs never expire),Yes,Yes,0 GB (Cloud),3D-printable STL miniatures & Shopify GLB without monthly lock-in
+Photo3D Photo-to-STL,https://photo3d.org/photo-to-stl,One-time buy-out packs,No,Yes,Yes,0 GB (Cloud),Bambu Studio & PrusaSlicer watertight STL conversion
+Photo3D Shopify GLB,https://photo3d.org/product-photo-to-glb-shopify-3d-viewer,One-time buy-out packs,No,Yes,Yes,0 GB (Cloud),Shopify AR product 3D viewer under 15 MB
+Meshy AI,https://www.meshy.ai/,Monthly/Annual Subscription,Yes (monthly reset),Partial (cleanup often needed),Yes,0 GB (Cloud),Daily high-volume game asset drafting
+Tripo AI,https://www.tripo3d.ai/,Monthly/Annual Subscription,Yes (monthly reset),Partial (remesh recommended),Yes,0 GB (Cloud),Rapid concept 3D previews
+Hyper3D Rodin,https://hyper3d.ai/,Subscription + Credits,Yes,Partial (dense mesh),Yes,0 GB (Cloud),High-poly VFX / DCC sculpting base
+Hunyuan3D / Trellis Local,https://github.com/Tencent/Hunyuan3D-2,Open Source (Self-hosted),N/A,Manual post-processing,Manual decimation,16-24 GB NVIDIA VRAM,Developers with local RTX 4090/5090 GPUs
